@@ -1,0 +1,28 @@
+# Framed Stream Codec
+
+> Encode and decode length-prefixed binary messages across fragmented or combined byte streams with strict size checks.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: library
+- Inputs: Byte payloads and bounded decoder input
+- Outputs: Encoded frames and decoded payloads
+- Example: `from tool import encode, Decoder`
+- Limitations: No sockets, encryption, integrity protection or authentication.
+- Topics: binary-protocol, protocol, python, streaming, tcp, unlimitedbd-labs, open-source, automation, python-library
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
